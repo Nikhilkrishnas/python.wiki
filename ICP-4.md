@@ -7,7 +7,8 @@
 # Problems:
 
 ## Aim: Apply naive bayes algorithm to iris dataset and then try to find the accuracy of the classifier.
-### Procedure : i) first load the iris dataset using pandas
+### Procedure : 
+i) first load the iris dataset using pandas
 
 ii) Then we use cross validation to split the dataset into training data and test data. Here test data is 20% of dataset.
 
@@ -21,7 +22,6 @@ iv) Find the accuracy using the score method.
 
 ## Aim: Apply Support Vector machine to the same iris dataset and see the accuracy.
 ### Procedure:
-
 i) load dataset and split the dataset into training data and test data.
 
 ii)use LinearSVC() to create a linear SVC classifier. Train the classifier and then predict the output on test data
@@ -34,7 +34,6 @@ iii) we see that the accuracy of linearsvc is more than naive bayes because naiv
 
 ## Aim : Apply Support vector machine with rbf as kernel and find the accuracy.
 ### Procedure:
-
 i) use svm.svc method with kernel= 'rbf' '
 
 ii) We see that the accuracy is more than the linear svc. This classifier classifies the data non linearly.

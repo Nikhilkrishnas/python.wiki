@@ -16,7 +16,7 @@ iii) use GuassianNB() to create a classifier. Then train the classifier using tr
 
 iv) Find the accuracy using the score method.
 
-### OUTPUT:
+### Output:
 
 ![](https://github.com/Nikhilkrishnas/python/blob/master/icp4/1.png?raw=true)
 
@@ -28,7 +28,7 @@ ii)use LinearSVC() to create a linear SVC classifier. Train the classifier and t
 
 iii) we see that the accuracy of linearsvc is more than naive bayes because naive bayes have an assumption that there is no correlation between input features.
 
-### OUTPUT :
+### Output :
 
 ![](https://github.com/Nikhilkrishnas/python/blob/master/icp4/2.png?raw=true)
 
@@ -38,6 +38,6 @@ i) use svm.svc method with kernel= 'rbf' '
 
 ii) We see that the accuracy is more than the linear svc. This classifier classifies the data non linearly.
 
-### OUTPUT:
+### Output:
 
 ![](https://github.com/Nikhilkrishnas/python/blob/master/icp4/3.png?raw=true)
